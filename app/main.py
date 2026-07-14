@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.database import engine, Base
 from app.routers import auth, todos
 
+import utils.transport
+import utils.session
 # Automatically create tables in SQLite on application startup
 # For production projects with migration requirements, Alembic should be used instead
 Base.metadata.create_all(bind=engine)
